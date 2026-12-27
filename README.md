@@ -6,7 +6,7 @@ A Node.js product API running on AWS Fargate behind an Application Load Balancer
 
 ![Architecture diagram](docs/architecture.png)
 
-*Diagram generated as code with the Python [diagrams](https://diagrams.mingrammer.com/) library.*
+*Solid arrows are direct requests, dashed arrows happen in the background, and dotted arrows are lookups.*
 
 ## What it demonstrates
 
